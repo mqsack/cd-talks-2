@@ -1,0 +1,16 @@
+{
+ "id": "sbSJfjGm4.FQsslFXBULQBMi_IQ-",
+ "series": "DR. LAD",
+ "title": "IV - Sat Afternoon Part 2",
+ "speaker": "IV - Sat Afternoon Part",
+ "named": true,
+ "added": "2026-12-30T19:28:53",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 2819
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
