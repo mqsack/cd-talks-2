@@ -1,0 +1,50 @@
+{
+ "id": "vsXcR1MdrvhuW7t6kqutECifTyA-",
+ "series": "KSA 6 2011",
+ "title": "Highlights",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T19:50:39",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 140
+  },
+  {
+   "file": "02.mp3",
+   "title": "Part 2",
+   "seconds": 150
+  },
+  {
+   "file": "03.mp3",
+   "title": "Part 3",
+   "seconds": 178
+  },
+  {
+   "file": "04.mp3",
+   "title": "Part 4",
+   "seconds": 448
+  },
+  {
+   "file": "05.mp3",
+   "title": "Part 5",
+   "seconds": 581
+  },
+  {
+   "file": "06.mp3",
+   "title": "Part 6",
+   "seconds": 411
+  },
+  {
+   "file": "07.mp3",
+   "title": "Part 7",
+   "seconds": 393
+  },
+  {
+   "file": "08.mp3",
+   "title": "Part 8",
+   "seconds": 152
+  }
+ ]
+}
