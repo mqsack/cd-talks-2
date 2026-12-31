@@ -1,0 +1,26 @@
+{
+ "id": "bHV.F.HUlD5REHK_dglfti2iIV4-",
+ "series": "DR. LAD",
+ "title": "I - Fri PM & Sat AM",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T19:10:14",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 1103
+  },
+  {
+   "file": "02.mp3",
+   "title": "Part 2",
+   "seconds": 1442
+  },
+  {
+   "file": "03.mp3",
+   "title": "Part 3",
+   "seconds": 1711
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
