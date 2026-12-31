@@ -1,0 +1,31 @@
+{
+ "id": "SsVJKv2ob4NbX3V2RpaShGM3s5g-",
+ "series": "Kripalu",
+ "title": "Ayurvedic Pranayama & Meditation for the Doshas",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T19:57:33",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 167
+  },
+  {
+   "file": "02.mp3",
+   "title": "Part 2",
+   "seconds": 1354
+  },
+  {
+   "file": "03.mp3",
+   "title": "Part 3",
+   "seconds": 1399
+  },
+  {
+   "file": "04.mp3",
+   "title": "Part 4",
+   "seconds": 1568
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
