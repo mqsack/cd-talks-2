@@ -1,0 +1,76 @@
+{
+ "id": "LJMHo1haX7nG7Gk0Un2kTlykU78-",
+ "series": "DR. LAD",
+ "title": "Chants",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T19:39:54",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 123
+  },
+  {
+   "file": "02.mp3",
+   "title": "Part 2",
+   "seconds": 72
+  },
+  {
+   "file": "03.mp3",
+   "title": "Part 3",
+   "seconds": 107
+  },
+  {
+   "file": "04.mp3",
+   "title": "Part 4",
+   "seconds": 64
+  },
+  {
+   "file": "05.mp3",
+   "title": "Part 5",
+   "seconds": 51
+  },
+  {
+   "file": "06.mp3",
+   "title": "Part 6",
+   "seconds": 98
+  },
+  {
+   "file": "07.mp3",
+   "title": "Part 7",
+   "seconds": 139
+  },
+  {
+   "file": "08.mp3",
+   "title": "Part 8",
+   "seconds": 49
+  },
+  {
+   "file": "09.mp3",
+   "title": "Part 9",
+   "seconds": 44
+  },
+  {
+   "file": "10.mp3",
+   "title": "Part 10",
+   "seconds": 70
+  },
+  {
+   "file": "11.mp3",
+   "title": "Part 11",
+   "seconds": 10
+  },
+  {
+   "file": "12.mp3",
+   "title": "Part 12",
+   "seconds": 67
+  },
+  {
+   "file": "13.mp3",
+   "title": "Part 13",
+   "seconds": 91
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
