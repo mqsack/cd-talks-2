@@ -1,0 +1,26 @@
+{
+ "id": "T.lQ1p8U7Izk_jXG_SvET3tYnY0-",
+ "series": "DR. LAD",
+ "title": "II - Sat Late AM",
+ "speaker": "",
+ "named": true,
+ "added": "2026-12-30T19:13:21",
+ "tracks": [
+  {
+   "file": "01.mp3",
+   "title": "Part 1",
+   "seconds": 1871
+  },
+  {
+   "file": "02.mp3",
+   "title": "Part 2",
+   "seconds": 680
+  },
+  {
+   "file": "03.mp3",
+   "title": "Part 3",
+   "seconds": 724
+  }
+ ],
+ "cleaned": "deep-filter 0.5.6 full"
+}
